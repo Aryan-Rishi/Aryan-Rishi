@@ -82,11 +82,27 @@ Working on AI agents and applied machine learning: agent security, reinforcement
 <br><sub>Team project · <a href="https://www.aryanrishi.com/projects/subterranean">Project page</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/Aryan-Rishi/Thread-Pendulum-Airspeed-Sensor"><img src="media/thread-pendulum.webp" alt="Thread-Pendulum Airspeed Sensor" width="100%"></a>
+<br><b><a href="https://github.com/Aryan-Rishi/Thread-Pendulum-Airspeed-Sensor">Thread-Pendulum Airspeed Sensor</a></b>
+<br>Contactless airspeed sensor: a thread pendulum tracked by a Raspberry Pi camera, streaming speed and uncertainty at 200 Hz
+<br><sub>Raspberry Pi CM5 · OpenCV · Extended Kalman Filter · Python</sub>
+<br><sub>Team project · <a href="https://www.aryanrishi.com/projects/thread-pendulum">Project page</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/Aryan-Rishi/Plate-Drag-Airspeed-Sensor"><img src="media/airspeed.webp" alt="Plate-Drag Airspeed Sensor" width="100%"></a>
 <br><b><a href="https://github.com/Aryan-Rishi/Plate-Drag-Airspeed-Sensor">Plate-Drag Airspeed Sensor</a></b>
 <br>Embedded airspeed sensor: a load cell, a velocity-domain Kalman filter and a 320 Hz stream
 <br><sub>STM32 · NAU7802 · Extended Kalman Filter · Python</sub>
 <br><sub>Team project · <a href="https://www.aryanrishi.com/projects/airspeed">Project page</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Aryan-Rishi/Multimodal-Disaster-Tweet-Classification"><img src="media/disaster-tweets.webp" alt="Multimodal Disaster Tweet Classification" width="100%"></a>
+<br><b><a href="https://github.com/Aryan-Rishi/Multimodal-Disaster-Tweet-Classification">Multimodal Disaster Tweet Classification</a></b>
+<br>Text, image and fusion models that sort disaster tweets by humanitarian need, tested with the photo or the text missing
+<br><sub>PyTorch · ResNet18 · TextCNN · BiLSTM</sub>
+<br><sub>Team project · <a href="https://www.aryanrishi.com/projects/disaster-tweets">Project page</a></sub>
 </td>
 </tr>
 </table>
